@@ -64,6 +64,16 @@
             "he_displaced_threshold_ft": ""
         }
     ],
+    "freqs": [
+        {
+            "id": "613379",
+            "airport_ref": "307751",
+            "airport_ident": "GB-0077",
+            "type": "SAFETYCOM",
+            "description": "Finmere Safetycom",
+            "frequency_mhz": "135.475"
+        }
+    ],
     "country": {
         "id": "302688",
         "code": "GB",

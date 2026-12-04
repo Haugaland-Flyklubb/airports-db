@@ -48,8 +48,40 @@
             "airport_ref": "5545",
             "airport_ident": "RJCH",
             "type": "ATIS",
-            "description": "ATIS",
+            "description": "",
             "frequency_mhz": "126.6"
+        },
+        {
+            "id": "613362",
+            "airport_ref": "5545",
+            "airport_ident": "RJCH",
+            "type": "DME",
+            "description": "HWE",
+            "frequency_mhz": "1157"
+        },
+        {
+            "id": "613363",
+            "airport_ref": "5545",
+            "airport_ident": "RJCH",
+            "type": "ILS",
+            "description": "ILS-LOC 12 (IHL)",
+            "frequency_mhz": "109.3"
+        },
+        {
+            "id": "613364",
+            "airport_ref": "5545",
+            "airport_ident": "RJCH",
+            "type": "ILS",
+            "description": "ILS-GP 12",
+            "frequency_mhz": "332"
+        },
+        {
+            "id": "613365",
+            "airport_ref": "5545",
+            "airport_ident": "RJCH",
+            "type": "ILS",
+            "description": "ILS-DME 12 (IHL)",
+            "frequency_mhz": "991"
         },
         {
             "id": "54512",
@@ -60,12 +92,28 @@
             "frequency_mhz": "120.85"
         },
         {
+            "id": "613366",
+            "airport_ref": "5545",
+            "airport_ident": "RJCH",
+            "type": "SBAS",
+            "description": "MBAS",
+            "frequency_mhz": "1575.42"
+        },
+        {
             "id": "54515",
             "airport_ref": "5545",
             "airport_ident": "RJCH",
             "type": "TWR",
-            "description": "TWR",
+            "description": "Hakodate Tower",
             "frequency_mhz": "118.35"
+        },
+        {
+            "id": "613361",
+            "airport_ref": "5545",
+            "airport_ident": "RJCH",
+            "type": "VOR",
+            "description": "HWE",
+            "frequency_mhz": "112.3"
         }
     ],
     "country": {
