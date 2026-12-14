@@ -24,47 +24,31 @@
             "airport_ref": "26391",
             "airport_ident": "UTST",
             "length_ft": "9843",
-            "width_ft": "138",
+            "width_ft": "147",
             "surface": "CON",
             "lighted": "1",
             "closed": "0",
             "le_ident": "07",
-            "le_latitude_deg": "37.28329849243164",
-            "le_longitude_deg": "67.29329681396484",
+            "le_latitude_deg": "37.283298",
+            "le_longitude_deg": "67.293297",
             "le_elevation_ft": "1014",
-            "le_heading_degT": "75",
+            "le_heading_degT": "74",
             "le_displaced_threshold_ft": "",
             "he_ident": "25",
-            "he_latitude_deg": "37.290000915527344",
-            "he_longitude_deg": "67.32499694824219",
+            "he_latitude_deg": "37.290001",
+            "he_longitude_deg": "67.324997",
             "he_elevation_ft": "1027",
-            "he_heading_degT": "255",
+            "he_heading_degT": "254",
             "he_displaced_threshold_ft": ""
         }
     ],
     "freqs": [
         {
-            "id": "71629",
-            "airport_ref": "26391",
-            "airport_ident": "UTST",
-            "type": "ACC",
-            "description": "SAMARKAND CON",
-            "frequency_mhz": "134.3"
-        },
-        {
-            "id": "71630",
-            "airport_ref": "26391",
-            "airport_ident": "UTST",
-            "type": "RDO",
-            "description": "RDO",
-            "frequency_mhz": "472.8"
-        },
-        {
             "id": "71631",
             "airport_ref": "26391",
             "airport_ident": "UTST",
-            "type": "TWR",
-            "description": "TWR",
+            "type": "TWR/ASR/VDF",
+            "description": "TERMEZ TOWER",
             "frequency_mhz": "118.6"
         }
     ],

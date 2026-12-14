@@ -1,7 +1,7 @@
 {
     "id": "26417",
     "ident": "UTSK",
-    "type": "small_airport",
+    "type": "medium_airport",
     "name": "Karshi Airport",
     "latitude_deg": "38.802246",
     "longitude_deg": "65.773068",
@@ -23,23 +23,33 @@
             "id": "246039",
             "airport_ref": "26417",
             "airport_ident": "UTSK",
-            "length_ft": "9299",
-            "width_ft": "144",
+            "length_ft": "9288",
+            "width_ft": "147",
             "surface": "ASP",
-            "lighted": "0",
+            "lighted": "1",
             "closed": "0",
             "le_ident": "16",
-            "le_latitude_deg": "38.8140983581543",
-            "le_longitude_deg": "65.77020263671875",
+            "le_latitude_deg": "38.814098",
+            "le_longitude_deg": "65.770203",
             "le_elevation_ft": "",
-            "le_heading_degT": "163.9",
+            "le_heading_degT": "164",
             "le_displaced_threshold_ft": "",
             "he_ident": "34",
-            "he_latitude_deg": "38.78960037231445",
-            "he_longitude_deg": "65.779296875",
+            "he_latitude_deg": "38.7896",
+            "he_longitude_deg": "65.779297",
             "he_elevation_ft": "",
-            "he_heading_degT": "343.9",
+            "he_heading_degT": "344",
             "he_displaced_threshold_ft": "430"
+        }
+    ],
+    "freqs": [
+        {
+            "id": "613550",
+            "airport_ref": "26417",
+            "airport_ident": "UTSK",
+            "type": "TWR",
+            "description": "KARSHI TOWER",
+            "frequency_mhz": "124.4"
         }
     ],
     "country": {

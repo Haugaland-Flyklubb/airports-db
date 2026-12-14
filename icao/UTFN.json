@@ -1,7 +1,7 @@
 {
     "id": "32038",
     "ident": "UTFN",
-    "type": "large_airport",
+    "type": "medium_airport",
     "name": "Namangan International Airport",
     "latitude_deg": "40.984622",
     "longitude_deg": "71.5578",
@@ -23,23 +23,41 @@
             "id": "255250",
             "airport_ref": "32038",
             "airport_ident": "UTFN",
-            "length_ft": "10698",
-            "width_ft": "160",
+            "length_ft": "10745",
+            "width_ft": "147",
             "surface": "ASP",
-            "lighted": "0",
+            "lighted": "1",
             "closed": "0",
             "le_ident": "10",
-            "le_latitude_deg": "40.98910140991211",
-            "le_longitude_deg": "71.53829956054688",
+            "le_latitude_deg": "40.989101",
+            "le_longitude_deg": "71.5383",
             "le_elevation_ft": "",
-            "le_heading_degT": "108",
+            "le_heading_degT": "109",
             "le_displaced_threshold_ft": "",
             "he_ident": "28",
-            "he_latitude_deg": "40.980098724365234",
-            "he_longitude_deg": "71.57520294189453",
+            "he_latitude_deg": "40.980099",
+            "he_longitude_deg": "71.575203",
             "he_elevation_ft": "",
-            "he_heading_degT": "288",
+            "he_heading_degT": "289",
             "he_displaced_threshold_ft": ""
+        }
+    ],
+    "freqs": [
+        {
+            "id": "613552",
+            "airport_ref": "32038",
+            "airport_ident": "UTFN",
+            "type": "APP",
+            "description": "NAMANGAN APPROACH",
+            "frequency_mhz": "125.6"
+        },
+        {
+            "id": "613551",
+            "airport_ref": "32038",
+            "airport_ident": "UTFN",
+            "type": "TWR",
+            "description": "NAMANGAN TOWER",
+            "frequency_mhz": "120.7"
         }
     ],
     "country": {

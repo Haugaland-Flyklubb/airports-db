@@ -23,23 +23,33 @@
             "id": "257440",
             "airport_ref": "31118",
             "airport_ident": "UTKF",
-            "length_ft": "9383",
+            "length_ft": "9390",
             "width_ft": "164",
             "surface": "ASP",
-            "lighted": "0",
+            "lighted": "1",
             "closed": "0",
             "le_ident": "18",
-            "le_latitude_deg": "40.37189865112305",
-            "le_longitude_deg": "71.74610137939453",
+            "le_latitude_deg": "40.371899",
+            "le_longitude_deg": "71.746101",
             "le_elevation_ft": "",
-            "le_heading_degT": "184",
+            "le_heading_degT": "183",
             "le_displaced_threshold_ft": "",
             "he_ident": "36",
-            "he_latitude_deg": "40.34560012817383",
-            "he_longitude_deg": "71.743896484375",
+            "he_latitude_deg": "40.3456",
+            "he_longitude_deg": "71.743896",
             "he_elevation_ft": "",
-            "he_heading_degT": "4",
+            "he_heading_degT": "3",
             "he_displaced_threshold_ft": ""
+        }
+    ],
+    "freqs": [
+        {
+            "id": "613549",
+            "airport_ref": "31118",
+            "airport_ident": "UTKF",
+            "type": "TWR",
+            "description": "FERGANA TOWER",
+            "frequency_mhz": "129.5"
         }
     ],
     "country": {

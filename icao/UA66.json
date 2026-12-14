@@ -1,7 +1,7 @@
 {
     "id": "26413",
     "ident": "UA66",
-    "type": "small_airport",
+    "type": "medium_airport",
     "name": "Chirchik Air Base",
     "latitude_deg": "41.512264",
     "longitude_deg": "69.574699",
@@ -23,23 +23,33 @@
             "id": "246035",
             "airport_ref": "26413",
             "airport_ident": "UA66",
-            "length_ft": "8183",
+            "length_ft": "8097",
             "width_ft": "105",
-            "surface": "CON",
+            "surface": "ferro-concrete",
             "lighted": "0",
             "closed": "0",
             "le_ident": "08",
-            "le_latitude_deg": "41.51499938964844",
-            "le_longitude_deg": "69.56060028076172",
+            "le_latitude_deg": "41.514999",
+            "le_longitude_deg": "69.5606",
             "le_elevation_ft": "",
-            "le_heading_degT": "81",
+            "le_heading_degT": "80",
             "le_displaced_threshold_ft": "",
             "he_ident": "26",
-            "he_latitude_deg": "41.51860046386719",
-            "he_longitude_deg": "69.59010314941406",
+            "he_latitude_deg": "41.5186",
+            "he_longitude_deg": "69.590103",
             "he_elevation_ft": "",
-            "he_heading_degT": "261",
+            "he_heading_degT": "260",
             "he_displaced_threshold_ft": ""
+        }
+    ],
+    "freqs": [
+        {
+            "id": "613545",
+            "airport_ref": "26413",
+            "airport_ident": "UA66",
+            "type": "TWR",
+            "description": "CHIRCHIK Tower",
+            "frequency_mhz": "124"
         }
     ],
     "country": {

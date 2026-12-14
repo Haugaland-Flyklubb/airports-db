@@ -25,21 +25,39 @@
             "airport_ident": "UTSA",
             "length_ft": "13123",
             "width_ft": "148",
-            "surface": "ASPH",
+            "surface": "CON",
             "lighted": "1",
             "closed": "0",
             "le_ident": "07",
-            "le_latitude_deg": "40.113426208496094",
-            "le_longitude_deg": "65.14833068847656",
+            "le_latitude_deg": "40.113426",
+            "le_longitude_deg": "65.148331",
             "le_elevation_ft": "1129",
-            "le_heading_degT": "",
+            "le_heading_degT": "78",
             "le_displaced_threshold_ft": "",
             "he_ident": "25",
-            "he_latitude_deg": "40.12126159667969",
-            "he_longitude_deg": "65.19413757324219",
+            "he_latitude_deg": "40.121262",
+            "he_longitude_deg": "65.194138",
             "he_elevation_ft": "1129",
-            "he_heading_degT": "",
+            "he_heading_degT": "258",
             "he_displaced_threshold_ft": ""
+        }
+    ],
+    "freqs": [
+        {
+            "id": "613543",
+            "airport_ref": "32561",
+            "airport_ident": "UTSA",
+            "type": "APP",
+            "description": "BUKHARA APPROACH",
+            "frequency_mhz": "124.6"
+        },
+        {
+            "id": "613542",
+            "airport_ref": "32561",
+            "airport_ident": "UTSA",
+            "type": "TWR",
+            "description": "NAVOI TOWER",
+            "frequency_mhz": "132"
         }
     ],
     "country": {
