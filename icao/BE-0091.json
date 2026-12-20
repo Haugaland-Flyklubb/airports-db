@@ -1,0 +1,39 @@
+{
+    "id": "613654",
+    "ident": "BE-0091",
+    "type": "closed",
+    "name": "EBVT",
+    "latitude_deg": "49.543",
+    "longitude_deg": "5.5732",
+    "elevation_ft": "",
+    "continent": "EU",
+    "iso_country": "BE",
+    "iso_region": "BE-WLX",
+    "municipality": "Virton",
+    "scheduled_service": "no",
+    "icao_code": "",
+    "iata_code": "",
+    "gps_code": "",
+    "local_code": "",
+    "home_link": "",
+    "wikipedia_link": "",
+    "keywords": "",
+    "country": {
+        "id": "302676",
+        "code": "BE",
+        "name": "Belgium",
+        "continent": "EU",
+        "wikipedia_link": "https://en.wikipedia.org/wiki/Belgium",
+        "keywords": "Aéroports de Belgique,Luchthavens van België"
+    },
+    "region": {
+        "id": "303078",
+        "code": "BE-WLX",
+        "local_code": "WLX",
+        "name": "Luxembourg Province",
+        "continent": "EU",
+        "iso_country": "BE",
+        "wikipedia_link": "https://en.wikipedia.org/wiki/Luxembourg_(Belgium)",
+        "keywords": "Wallonia, Walloon Region"
+    }
+}
