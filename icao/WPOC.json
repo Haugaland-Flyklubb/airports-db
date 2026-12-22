@@ -31,15 +31,33 @@
             "le_ident": "09",
             "le_latitude_deg": "",
             "le_longitude_deg": "",
-            "le_elevation_ft": "",
+            "le_elevation_ft": "14",
             "le_heading_degT": "",
             "le_displaced_threshold_ft": "",
             "he_ident": "27",
             "he_latitude_deg": "",
             "he_longitude_deg": "",
-            "he_elevation_ft": "",
+            "he_elevation_ft": "14",
             "he_heading_degT": "",
             "he_displaced_threshold_ft": ""
+        }
+    ],
+    "freqs": [
+        {
+            "id": "613698",
+            "airport_ref": "35138",
+            "airport_ident": "WPOC",
+            "type": "CTAF",
+            "description": "Timor Common Low",
+            "frequency_mhz": "127.1"
+        },
+        {
+            "id": "613697",
+            "airport_ref": "35138",
+            "airport_ident": "WPOC",
+            "type": "INFO",
+            "description": "Sandalo Info",
+            "frequency_mhz": "122.35"
         }
     ],
     "country": {

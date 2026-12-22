@@ -11,9 +11,9 @@ The repository will be updated automatically every day at 7:00 UTC. You can get 
 
 |                 | Number registered |
 | --------------- | ----------------- |
-| Airports        | 86 585            |
-| Runways         | 49 955            |
-| Frequencies     | 30 425            |
+| Airports        | 86 592            |
+| Runways         | 49 958            |
+| Frequencies     | 30 427            |
 | Navigation aids | 11 008            |
 | Countries       | 249               |
 | Regions         | 3 989             |

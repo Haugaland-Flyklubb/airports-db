@@ -48,24 +48,16 @@
             "airport_ref": "26881",
             "airport_ident": "WPDL",
             "type": "APP",
-            "description": "COMORO APP/TWR",
+            "description": "Dili Apporach",
             "frequency_mhz": "122.9"
         },
         {
             "id": "57817",
             "airport_ref": "26881",
             "airport_ident": "WPDL",
-            "type": "GND",
-            "description": "COMORO GND",
+            "type": "TWR",
+            "description": "Dili Tower",
             "frequency_mhz": "133.9"
-        },
-        {
-            "id": "57818",
-            "airport_ref": "26881",
-            "airport_ident": "WPDL",
-            "type": "MISC",
-            "description": "PCL",
-            "frequency_mhz": "125.5"
         }
     ],
     "country": {

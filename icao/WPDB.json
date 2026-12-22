@@ -28,13 +28,13 @@
             "surface": "ASP",
             "lighted": "1",
             "closed": "0",
-            "le_ident": "16",
+            "le_ident": "17",
             "le_latitude_deg": "-9.29866",
             "le_longitude_deg": "125.286003",
             "le_elevation_ft": "96",
             "le_heading_degT": "167",
             "le_displaced_threshold_ft": "500",
-            "he_ident": "34",
+            "he_ident": "35",
             "he_latitude_deg": "-9.30796",
             "he_longitude_deg": "125.288002",
             "he_elevation_ft": "53",
@@ -43,6 +43,14 @@
         }
     ],
     "freqs": [
+        {
+            "id": "613693",
+            "airport_ref": "26880",
+            "airport_ident": "WPDB",
+            "type": "AFIZ",
+            "description": "Kayrala Info (2200-0500)",
+            "frequency_mhz": "129.7"
+        },
         {
             "id": "57813",
             "airport_ref": "26880",
