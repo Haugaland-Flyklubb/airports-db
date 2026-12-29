@@ -25,19 +25,19 @@
             "airport_ident": "EYVI",
             "length_ft": "8251",
             "width_ft": "164",
-            "surface": "ASP",
+            "surface": "ASPH",
             "lighted": "1",
             "closed": "0",
             "le_ident": "01",
-            "le_latitude_deg": "54.62369918823242",
-            "le_longitude_deg": "25.278499603271484",
-            "le_elevation_ft": "594",
+            "le_latitude_deg": "54.623699",
+            "le_longitude_deg": "25.2785",
+            "le_elevation_ft": "595",
             "le_heading_degT": "22",
             "le_displaced_threshold_ft": "",
             "he_ident": "19",
-            "he_latitude_deg": "54.64459991455078",
-            "he_longitude_deg": "25.293100357055664",
-            "he_elevation_ft": "646",
+            "he_latitude_deg": "54.6446",
+            "he_longitude_deg": "25.2931",
+            "he_elevation_ft": "649",
             "he_heading_degT": "202",
             "he_displaced_threshold_ft": ""
         }
@@ -48,24 +48,32 @@
             "airport_ref": "2766",
             "airport_ident": "EYVI",
             "type": "APP",
-            "description": "APP",
-            "frequency_mhz": "120.7"
+            "description": "VILNIUS APPROACH",
+            "frequency_mhz": "120.705"
         },
         {
             "id": "55175",
             "airport_ref": "2766",
             "airport_ident": "EYVI",
             "type": "ATIS",
-            "description": "ATIS",
-            "frequency_mhz": "125.8"
+            "description": "VILNIUS ATIS",
+            "frequency_mhz": "125.805"
+        },
+        {
+            "id": "613757",
+            "airport_ref": "2766",
+            "airport_ident": "EYVI",
+            "type": "FIS",
+            "description": "VILNIUS INFORMATION",
+            "frequency_mhz": "123.855"
         },
         {
             "id": "55176",
             "airport_ref": "2766",
             "airport_ident": "EYVI",
             "type": "TWR",
-            "description": "TWR",
-            "frequency_mhz": "118.2"
+            "description": "VILNIUS TOWER",
+            "frequency_mhz": "118.205"
         }
     ],
     "country": {
