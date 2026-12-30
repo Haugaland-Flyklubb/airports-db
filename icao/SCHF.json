@@ -1,0 +1,39 @@
+{
+    "id": "613772",
+    "ident": "SCHF",
+    "type": "small_airport",
+    "name": "Chufquén Airport",
+    "latitude_deg": "-38.359722",
+    "longitude_deg": "-72.684722",
+    "elevation_ft": "774",
+    "continent": "SA",
+    "iso_country": "CL",
+    "iso_region": "CL-AR",
+    "municipality": "Traiguén",
+    "scheduled_service": "no",
+    "icao_code": "SCHF",
+    "iata_code": "",
+    "gps_code": "SCHF",
+    "local_code": "",
+    "home_link": "",
+    "wikipedia_link": "",
+    "keywords": "",
+    "country": {
+        "id": "302792",
+        "code": "CL",
+        "name": "Chile",
+        "continent": "SA",
+        "wikipedia_link": "https://en.wikipedia.org/wiki/Chile",
+        "keywords": "Aeropuertos de Chile"
+    },
+    "region": {
+        "id": "303399",
+        "code": "CL-AR",
+        "local_code": "AR",
+        "name": "Araucanía Region",
+        "continent": "SA",
+        "iso_country": "CL",
+        "wikipedia_link": "https://en.wikipedia.org/wiki/Araucanía_Region",
+        "keywords": "Airports in Araucanía Region"
+    }
+}

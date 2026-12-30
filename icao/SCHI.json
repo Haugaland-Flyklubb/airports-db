@@ -1,0 +1,39 @@
+{
+    "id": "613773",
+    "ident": "SCHI",
+    "type": "small_airport",
+    "name": "Ranchillo Airport",
+    "latitude_deg": "-36.418611",
+    "longitude_deg": "-72.033056",
+    "elevation_ft": "541",
+    "continent": "SA",
+    "iso_country": "CL",
+    "iso_region": "CL-NB",
+    "municipality": "San Carlos",
+    "scheduled_service": "no",
+    "icao_code": "SCHI",
+    "iata_code": "",
+    "gps_code": "SCHI",
+    "local_code": "",
+    "home_link": "",
+    "wikipedia_link": "",
+    "keywords": "",
+    "country": {
+        "id": "302792",
+        "code": "CL",
+        "name": "Chile",
+        "continent": "SA",
+        "wikipedia_link": "https://en.wikipedia.org/wiki/Chile",
+        "keywords": "Aeropuertos de Chile"
+    },
+    "region": {
+        "id": "552946",
+        "code": "CL-NB",
+        "local_code": "NB",
+        "name": "Ñuble Region",
+        "continent": "SA",
+        "iso_country": "CL",
+        "wikipedia_link": "https://en.wikipedia.org/wiki/%C3%91uble_Region",
+        "keywords": ""
+    }
+}
