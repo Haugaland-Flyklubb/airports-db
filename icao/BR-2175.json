@@ -1,10 +1,10 @@
 {
     "id": "357",
     "ident": "BR-2175",
-    "type": "closed",
+    "type": "small_airport",
     "name": "Carinhanha Airport",
-    "latitude_deg": "-14.299432",
-    "longitude_deg": "-43.797694",
+    "latitude_deg": "-14.299183",
+    "longitude_deg": "-43.798275",
     "elevation_ft": "1483",
     "continent": "SA",
     "iso_country": "BR",
@@ -13,11 +13,11 @@
     "scheduled_service": "no",
     "icao_code": "",
     "iata_code": "",
-    "gps_code": "",
-    "local_code": "",
+    "gps_code": "SID0",
+    "local_code": "BA0024",
     "home_link": "",
     "wikipedia_link": "",
-    "keywords": "SNNH, BA0024",
+    "keywords": "SNNH",
     "runways": [
         {
             "id": "576739",
